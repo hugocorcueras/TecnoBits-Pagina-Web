@@ -82,6 +82,30 @@ nav a:not(.btn):hover::after,nav a.activo::after{scale:1 1}
 .aparece{animation:subir .6s ease both}
 @keyframes subir{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.svc-section{background:var(--gris)}
+.svc-kicker,.svc-tag{color:var(--azul);font-weight:800;text-transform:uppercase;letter-spacing:1.2px;font-size:11px}
+.svc-kicker{margin-bottom:8px;letter-spacing:1.8px}
+.svc-price{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px;color:var(--suave);font-size:14px}
+.svc-price strong{background:#e0edff;color:#164b9b;border:1px solid #c5dbfa;padding:5px 12px;border-radius:99px;font-size:13px}
+.svc-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.svc-filters button{font:inherit;font-size:13px;font-weight:700;cursor:pointer;border:1px solid var(--borde);background:#fff;color:var(--suave);padding:8px 16px;border-radius:99px}
+.svc-filters button[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.svc-filters button:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc-card{border:1px solid var(--borde);border-radius:18px;background:#fff;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 16px #0b1a2e08;transition:transform .2s,box-shadow .2s}
+.svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #0b1a2e15}
+.svc-card[hidden]{display:none}
+.svc-art{height:180px;background:linear-gradient(135deg,#0b1a2e,#16477d)}
+.svc-art svg{width:100%;height:100%;display:block}
+.svc-body{padding:22px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.svc-tag{font-size:10px;margin-bottom:8px}
+.svc-body h3{font-size:23px;line-height:1.2}
+.svc-body p{font-size:14px;color:var(--suave);margin:10px 0 20px}
+@media(max-width:850px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.svc-card{transition:none}}
+
 </style>
 </head>
 <body>
@@ -93,13 +117,50 @@ nav a:not(.btn):hover::after,nav a.activo::after{scale:1 1}
 <div class="hero" id="inicio"><div class="wrap dos"><div>
 <h1>Páginas web que hacen lucir tu <span>negocio</span></h1>
 <p>Diseñamos páginas web, catálogos, menús digitales y árboles de enlaces para que tus clientes te encuentren, vean lo que ofreces y te escriban. Y si tu equipo lo necesita, también instalamos Office y otros programas.</p>
-<div class="acciones"><a class="btn" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20precios%20de%20sus%20servicios.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información</a><a class="btn alt" href="#servicios">Ver servicios</a></div>
+<div class="acciones"><a class="btn" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20precios%20de%20sus%20servicios.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información</a><a class="btn alt" href="https://hugocorcueras.github.io/TecnoBits-Catalogo/" target="_blank" rel="noopener noreferrer">Ver catálogo ↗</a></div>
 </div>
 <ul class="pasos" aria-label="Por qué elegirnos"><li><b>Diseños que llaman la atención</b>Páginas modernas, con color y movimiento, pensadas para tu marca.</li><li><b>Se ven bien en el celular</b>Tu página, catálogo o menú se adapta a teléfono, tablet y computadora.</li><li><b>Tus clientes a un toque</b>Botones directos a WhatsApp y a tus redes sociales.</li></ul>
 </div></div>
-<section id="servicios"><div class="wrap">
-<h2>Servicios</h2><p class="intro">Soluciones digitales para tu negocio y programas para tu equipo.</p>
-<div class="grid"><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01M8 12h8M8 15h5"/></svg></span><h3>Páginas web</h3><p>Tu negocio en internet, con tu información, servicios y contacto en un solo lugar.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22.5z"/><path d="M4 4.5v18M8 6h8M8 10h8"/></svg></span><h3>Catálogos digitales</h3><p>Muestra tus productos y precios, y compártelos con un enlace.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20cat%C3%A1logo%20digital." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v8m-3-8v5a3 3 0 0 0 6 0V2M6 10v12M18 22V2c-2.5 1.5-4 4.5-4 9v3h4"/></svg></span><h3>Menús digitales</h3><p>Ideal para restaurantes y cafeterías: tu menú siempre a la mano en el celular.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20men%C3%BA%20digital." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="5" rx="1.5"/><rect x="2" y="16.5" width="8" height="5" rx="1.5"/><rect x="14" y="16.5" width="8" height="5" rx="1.5"/><path d="M12 7.5v4m-6 0h12m-12 0v5m12-5v5"/></svg></span><h3>Árbol de enlaces</h3><p>Todas tus redes, WhatsApp y ubicación en un solo enlace para tu perfil.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20%C3%A1rbol%20de%20enlaces." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><h3>¿Tienes otra idea?</h3><p>Cuéntanos qué servicio digital necesitas y te orientamos.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20tengo%20una%20idea%20para%20un%20servicio%20digital.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v8m0 0 3-3m-3 3-3-3M8 18h8"/></svg></span><h3>Instalación de Office</h3><p>¿Necesitas Office u otro programa en tu equipo? Te ayudamos a instalarlo.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20precios%20de%20sus%20servicios.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información →</a></article></div>
+<section id="servicios" class="svc-section"><div class="wrap">
+<p class="svc-kicker">Servicios</p><h2>Explora el catálogo</h2>
+<p class="intro">Selecciona un servicio para conocer nuestras opciones en el catálogo.</p>
+<div class="svc-price"><strong>Opciones desde $100</strong><span>Dale a tus clientes una forma sencilla de conocer tu negocio.</span></div>
+<div class="svc-filters" aria-label="Filtrar servicios">
+<button type="button" data-filter="all" aria-pressed="true">Todos</button>
+<button type="button" data-filter="web" aria-pressed="false">Web y negocios</button>
+<button type="button" data-filter="media" aria-pressed="false">Publicidad y video</button>
+<button type="button" data-filter="support" aria-pressed="false">Soporte</button>
+</div>
+<div class="svc-grid">
+<article class="svc-card" data-group="web">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><rect x="72" y="31" width="215" height="119" rx="9" fill="#102944" stroke="#77a9d8"/><path d="M72 52h215" stroke="#77a9d8"/><circle cx="85" cy="42" r="3" fill="#19d3f3"/><rect x="89" y="66" width="181" height="49" rx="5" fill="#0a5fe0"/><path d="M185 109l25-32 17 22 18-27 20 37" fill="#19d3f3"/><rect x="99" y="78" width="67" height="5" rx="2" fill="white"/><rect x="99" y="89" width="45" height="4" rx="2" fill="#b9d6f2"/><path d="M89 129h50m12 0h50m12 0h57" stroke="#72a8d5" stroke-width="5" stroke-linecap="round"/></svg></div>
+<div class="svc-body"><span class="svc-tag">Web y negocios</span><h3>Página web</h3><p>Presenta tu negocio, servicios y datos de contacto en una página adaptable a celulares y computadoras.</p>
+</div></article>
+<article class="svc-card" data-group="web">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><rect x="76" y="23" width="208" height="134" rx="10" fill="#102944" stroke="#77a9d8"/><g fill="#194a79"><rect x="90" y="37" width="53" height="78" rx="5"/><rect x="153" y="37" width="53" height="78" rx="5"/><rect x="216" y="37" width="53" height="78" rx="5"/></g><g fill="#19d3f3"><circle cx="116" cy="74" r="15"/><rect x="165" y="58" width="28" height="32" rx="5"/><path d="M227 88l15-34 17 34Z"/></g><path d="M93 129h38m25 0h38m25 0h38" stroke="#a8c9e7" stroke-width="5" stroke-linecap="round"/></svg></div>
+<div class="svc-body"><span class="svc-tag">Web y negocios</span><h3>Catálogo digital</h3><p>Organiza tus productos con imágenes, descripciones y precios en un enlace fácil de compartir.</p>
+</div></article>
+<article class="svc-card" data-group="web">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><rect x="116" y="15" width="128" height="151" rx="12" fill="#102944" stroke="#77a9d8"/><rect x="127" y="27" width="106" height="34" rx="5" fill="#0a5fe0"/><path d="M151 44h57" stroke="#19d3f3" stroke-width="6" stroke-linecap="round"/><g fill="#19d3f3"><circle cx="140" cy="81" r="8"/><circle cx="140" cy="108" r="8"/><circle cx="140" cy="135" r="8"/></g><path d="M156 78h52m-52 7h29m-29 20h52m-52 7h29m-29 20h52m-52 7h29" stroke="#a8c9e7" stroke-width="3" stroke-linecap="round"/></svg></div>
+<div class="svc-body"><span class="svc-tag">Web y negocios</span><h3>Menú digital</h3><p>Muestra platillos, bebidas y precios en un menú para consultar desde el celular.</p>
+</div></article>
+<article class="svc-card" data-group="web">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><circle cx="180" cy="39" r="19" fill="#0a5fe0" stroke="#19d3f3"/><path d="M180 58v21m-60 14V79h120v14m-60-14v14" fill="none" stroke="#77a9d8" stroke-width="3"/><g fill="#102944" stroke="#19d3f3"><rect x="88" y="94" width="64" height="37" rx="8"/><rect x="148" y="94" width="64" height="37" rx="8"/><rect x="208" y="94" width="64" height="37" rx="8"/></g><g stroke="#a8c9e7" stroke-width="4" stroke-linecap="round"><path d="M103 112h34m26 0h34m26 0h34"/></g></svg></div>
+<div class="svc-body"><span class="svc-tag">Web y negocios</span><h3>Árbol de enlaces</h3><p>Reúne tus redes sociales, WhatsApp y ubicación en una sola página para tu perfil.</p>
+</div></article>
+<article class="svc-card" data-group="media">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><rect x="88" y="22" width="184" height="137" rx="10" fill="#102944" stroke="#77a9d8"/><rect x="99" y="33" width="162" height="83" rx="6" fill="#0a5fe0"/><path d="M131 79l62-25v51l-62-20Z" fill="#19d3f3"/><path d="M142 87l10 20h14l-8-24" fill="#a6edfa"/><path d="M207 61l12-9m-10 25h17m-19 16 12 9" stroke="white" stroke-width="3" stroke-linecap="round"/><path d="M106 130h91m-91 10h53" stroke="#a8c9e7" stroke-width="4" stroke-linecap="round"/></svg></div>
+<div class="svc-body"><span class="svc-tag">Publicidad y video</span><h3>Creación de anuncios</h3><p>Diseños promocionales para comunicar ofertas, productos o servicios en redes sociales.</p>
+</div></article>
+<article class="svc-card" data-group="media">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><rect x="72" y="28" width="216" height="125" rx="10" fill="#102944" stroke="#77a9d8"/><rect x="83" y="39" width="194" height="86" rx="5" fill="#0a5fe0"/><circle cx="180" cy="82" r="24" fill="#0b1a2e" opacity=".8"/><path d="M174 68l19 14-19 14Z" fill="#19d3f3"/><path d="M88 139h181" stroke="#557b9e" stroke-width="4" stroke-linecap="round"/><path d="M88 139h75" stroke="#19d3f3" stroke-width="4" stroke-linecap="round"/><circle cx="163" cy="139" r="5" fill="white"/></svg></div>
+<div class="svc-body"><span class="svc-tag">Publicidad y video</span><h3>Creación de videos</h3><p>Videos promocionales para presentar tu negocio, productos o servicios en redes sociales.</p>
+</div></article>
+<article class="svc-card" data-group="support">
+<div class="svc-art" aria-hidden="true"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet"><g opacity=".15" stroke="#8ac9ff" stroke-width="1"><path d="M0 30h360M0 60h360M0 90h360M0 120h360M0 150h360M30 0v180M60 0v180M90 0v180M120 0v180M150 0v180M180 0v180M210 0v180M240 0v180M270 0v180M300 0v180M330 0v180"/></g><rect x="88" y="24" width="184" height="132" rx="10" fill="#102944" stroke="#77a9d8"/><rect x="103" y="39" width="66" height="95" rx="6" fill="#0a5fe0"/><path d="M116 61l6 44 12-26 12 26 9-44" fill="none" stroke="#19d3f3" stroke-width="5" stroke-linejoin="round"/><path d="M183 51h69m-69 17h54m-54 17h69" stroke="#a8c9e7" stroke-width="5" stroke-linecap="round"/><circle cx="220" cy="117" r="17" fill="#19d3f3"/><path d="M212 117l6 6 10-12" fill="none" stroke="#0b1a2e" stroke-width="3" stroke-linecap="round"/></svg></div>
+<div class="svc-body"><span class="svc-tag">Soporte</span><h3>Instalación de Office y programas</h3><p>Solicita ayuda para instalar Office u otros programas en tu equipo. Las licencias se gestionan según corresponda.</p>
+</div></article>
+</div>
 </div></section>
 <section id="redes" class="gris"><div class="wrap">
 <h2>Síguenos</h2><p class="intro">Nuestras redes sociales oficiales.</p>
@@ -130,6 +191,15 @@ if('IntersectionObserver' in window){
   }),{rootMargin:'-45% 0px -50% 0px'});
   document.querySelectorAll('#inicio,section').forEach(x=>zona.observe(x));
 }
+
+const serviceFilters=document.querySelectorAll('.svc-filters button');
+serviceFilters.forEach(button=>button.addEventListener('click',()=>{
+  serviceFilters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  document.querySelectorAll('.svc-card').forEach(card=>{
+    card.hidden=button.dataset.filter!=='all' && card.dataset.group!==button.dataset.filter;
+  });
+}));
+
 </script>
 </body>
 </html>
