@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1a2e">
+<meta name="description" content="TecnoBits: páginas web, catálogos, menús digitales y árboles de enlaces para tu negocio. También instalación de Office y programas.">
+<title>TecnoBits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#0b1a2e;--suave:#506075;--borde:#dde5ee;--gris:#f4f7fb;--azul:#0a5fe0;--cian:#19d3f3;--verde:#0d7d3f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Manrope,Arial,sans-serif;color:var(--tinta);background:#fff;line-height:1.6}
+h1,h2,.logo{font-family:Sora,Manrope,sans-serif;letter-spacing:-.035em;line-height:1.15}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--cian);outline-offset:3px}
+.wrap{width:min(100% - 36px,1080px);margin:auto}
+.barra{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--borde)}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{font-size:22px;font-weight:800}.logo span{color:var(--azul)}
+nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-size:14px;font-weight:700;background:var(--verde);color:#fff}
+.btn.alt{background:transparent;border:1px solid #ffffff55}
+.hero{background:radial-gradient(90% 120% at 90% 0,#14427c,var(--tinta) 65%);color:#fff;padding:clamp(64px,11vw,128px) 0}
+h1{max-width:15ch;font-size:clamp(36px,6.4vw,64px)}h1 span{color:var(--cian)}
+.hero p{max-width:46ch;margin:20px 0 30px;color:#c5d5ea;font-size:17px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:clamp(56px,8vw,96px) 0}
+h2{font-size:clamp(28px,4vw,38px)}
+.intro{margin:10px 0 36px;color:var(--suave)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:26px;border:1px solid var(--borde);border-radius:16px}
+.card .ico{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#e8f1ff;color:var(--azul)}
+.ico svg{width:24px;height:24px;flex:none}
+.card h3{font-size:17px;line-height:1.3}.card p{color:var(--suave);font-size:14px}
+.mas{margin-top:auto;font-size:13px;font-weight:700}
+.mas{color:var(--azul);padding:6px 0}
+.gris{background:var(--gris)}
+.redes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.red{display:flex;align-items:center;gap:14px;padding:18px;border:1px solid var(--borde);border-radius:14px;background:#fff}
+.red:hover{border-color:var(--azul)}
+.red .ico{display:grid;place-items:center;width:44px;height:44px;border-radius:11px;background:var(--tinta);color:#fff;flex:none}
+.red b,.red small{display:block}.red small{color:var(--suave);font-size:12px}
+.cta{text-align:center}.cta .intro{margin-bottom:26px}
+footer{background:var(--tinta);color:#b8c8de;padding:34px 0;font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer .logo{color:#fff}footer .logo span{color:var(--cian)}
+.dos{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.pasos{list-style:none;background:#ffffff0f;border:1px solid #ffffff26;border-radius:18px;padding:10px 26px}
+.pasos li{position:relative;padding:18px 0 18px 52px;color:#c5d5ea;font-size:14px}
+.pasos li+li{border-top:1px solid #ffffff1f}
+.pasos li::before{content:"✓";position:absolute;left:0;top:22px;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--cian);color:var(--tinta);font-weight:800}
+.pasos b{display:block;color:#fff;font-size:16px}
+@media(max-width:800px){.dos{grid-template-columns:1fr}}
+@media(max-width:600px){nav a:not(.btn){display:none}.acciones .btn{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Efectos */
+.btn{position:relative;overflow:hidden;transition:translate .2s,scale .1s,box-shadow .2s}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(90deg,transparent,#ffffff66,transparent);transform:skewX(-20deg);transition:left .5s}
+.btn:hover,.btn:focus-visible{translate:0 -3px;box-shadow:0 10px 22px #0003}
+.btn:hover::after,.btn:focus-visible::after{left:130%}
+.btn:active{scale:.96}
+.hero .btn:not(.alt){animation:pulso 2.4s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 #19d3f399}70%,100%{box-shadow:0 0 0 14px #19d3f300}}
+.card,.red{transition:translate .25s,box-shadow .25s,border-color .25s}
+.card:hover,.red:hover{translate:0 -6px;border-color:var(--azul);box-shadow:0 16px 32px #0b1a2e1f}
+.ico{transition:rotate .25s,scale .25s}
+.card:hover .ico,.red:hover .ico{rotate:-6deg;scale:1.1}
+.mas{transition:translate .2s}.mas:hover{translate:4px 0}
+.pasos li{transition:translate .25s}.pasos li:hover{translate:6px 0}
+nav a:not(.btn){position:relative;padding:6px 0}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--azul);scale:0 1;transition:scale .25s}
+nav a:not(.btn):hover::after,nav a.activo::after{scale:1 1}
+.oculto{opacity:0;transform:translateY(28px)}
+.aparece{animation:subir .6s ease both}
+@keyframes subir{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="barra"><div class="wrap">
+<a class="logo" href="#inicio">Tecno<span>Bits</span></a>
+<nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#redes">Redes</a><a href="#contacto">Contacto</a><a class="btn" href="https://wa.me/526861915561" target="_blank" rel="noopener noreferrer">WhatsApp</a></nav>
+</div></header>
+<main>
+<div class="hero" id="inicio"><div class="wrap dos"><div>
+<h1>Páginas web que hacen lucir tu <span>negocio</span></h1>
+<p>Diseñamos páginas web, catálogos, menús digitales y árboles de enlaces para que tus clientes te encuentren, vean lo que ofreces y te escriban. Y si tu equipo lo necesita, también instalamos Office y otros programas.</p>
+<div class="acciones"><a class="btn" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20precios%20de%20sus%20servicios.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información</a><a class="btn alt" href="#servicios">Ver servicios</a></div>
+</div>
+<ul class="pasos" aria-label="Por qué elegirnos"><li><b>Diseños que llaman la atención</b>Páginas modernas, con color y movimiento, pensadas para tu marca.</li><li><b>Se ven bien en el celular</b>Tu página, catálogo o menú se adapta a teléfono, tablet y computadora.</li><li><b>Tus clientes a un toque</b>Botones directos a WhatsApp y a tus redes sociales.</li></ul>
+</div></div>
+<section id="servicios"><div class="wrap">
+<h2>Servicios</h2><p class="intro">Soluciones digitales para tu negocio y programas para tu equipo.</p>
+<div class="grid"><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01M8 12h8M8 15h5"/></svg></span><h3>Páginas web</h3><p>Tu negocio en internet, con tu información, servicios y contacto en un solo lugar.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22.5z"/><path d="M4 4.5v18M8 6h8M8 10h8"/></svg></span><h3>Catálogos digitales</h3><p>Muestra tus productos y precios, y compártelos con un enlace.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20cat%C3%A1logo%20digital." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v8m-3-8v5a3 3 0 0 0 6 0V2M6 10v12M18 22V2c-2.5 1.5-4 4.5-4 9v3h4"/></svg></span><h3>Menús digitales</h3><p>Ideal para restaurantes y cafeterías: tu menú siempre a la mano en el celular.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20men%C3%BA%20digital." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="5" rx="1.5"/><rect x="2" y="16.5" width="8" height="5" rx="1.5"/><rect x="14" y="16.5" width="8" height="5" rx="1.5"/><path d="M12 7.5v4m-6 0h12m-12 0v5m12-5v5"/></svg></span><h3>Árbol de enlaces</h3><p>Todas tus redes, WhatsApp y ubicación en un solo enlace para tu perfil.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20%C3%A1rbol%20de%20enlaces." target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><h3>¿Tienes otra idea?</h3><p>Cuéntanos qué servicio digital necesitas y te orientamos.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20tengo%20una%20idea%20para%20un%20servicio%20digital.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información →</a></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v8m0 0 3-3m-3 3-3-3M8 18h8"/></svg></span><h3>Instalación de Office</h3><p>¿Necesitas Office u otro programa en tu equipo? Te ayudamos a instalarlo.</p><a class="mas" href="https://wa.me/526861915561?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20precios%20de%20sus%20servicios.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Pedir información →</a></article></div>
+</div></section>
+<section id="redes" class="gris"><div class="wrap">
+<h2>Síguenos</h2><p class="intro">Nuestras redes sociales oficiales.</p>
+<div class="redes"><a class="red tiktok" href="https://www.tiktok.com/@tecnobits5" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.4a5.8 5.8 0 0 1-3.5-1.2 5.9 5.9 0 0 1-2.1-3.7h-3.7v14.3a2.5 2.5 0 1 1-2.5-2.5c.4 0 .8.1 1.1.3v-3.8a6.2 6.2 0 1 0 5.1 6.1V8.7a9.5 9.5 0 0 0 5.6 1.8V6.8c0-.1 0-.3 0-.4Z"/></svg></span><span><b>TikTok</b><small>Trucos y novedades en video</small></span></a><a class="red instagram" href="https://www.instagram.com/tecnobits2026?hvrq=MWlna2FtN2RpNGMxYg==" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.6" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span><span><b>Instagram</b><small>Novedades y contenido</small></span></a><a class="red youtube" href="https://youtube.com/@tecnobits-x2f?si=lpDcok10QessDZSD" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg></span><span><b>YouTube</b><small>Nuestros videos</small></span></a><a class="red facebook" href="https://www.facebook.com/share/1J7JBBFNA2/" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.6 21v-8.2h2.75l.41-3.2H13.6V7.56c0-.93.26-1.56 1.59-1.56h1.69V3.14A22.4 22.4 0 0 0 14.42 3c-2.44 0-4.11 1.49-4.11 4.23V9.6H7.55v3.2h2.76V21h3.3Z"/></svg></span><span><b>Facebook</b><small>Entérate de las novedades</small></span></a></div>
+</div></section>
+<section id="contacto" class="cta"><div class="wrap">
+<h2>¿Necesitas ayuda?</h2><p class="intro">Cuéntanos qué buscas o déjanos un comentario por WhatsApp.</p>
+<a class="btn" href="https://wa.me/526861915561?text=Hola%2C%20necesito%20ayuda%20y%20quiero%20dejar%20un%20comentario.%20%C2%BFMe%20pueden%20orientar%3F" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span class="logo">Tecno<span>Bits</span></span><span>WhatsApp: +52 686 191 5561</span></div></footer>
+<script>
+const links=document.querySelectorAll('nav a:not(.btn)');
+if('IntersectionObserver' in window){
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const ver=new IntersectionObserver(es=>es.forEach(e=>{
+      if(!e.isIntersecting)return;
+      e.target.classList.replace('oculto','aparece');
+      e.target.addEventListener('animationend',()=>e.target.classList.remove('aparece'),{once:true});
+      ver.unobserve(e.target);
+    }),{threshold:.15});
+    document.querySelectorAll('section h2,.intro,.card,.red,.cta .btn').forEach((el,i)=>{
+      el.classList.add('oculto');el.style.animationDelay=(i%4)*.08+'s';ver.observe(el);
+    });
+  }
+  const zona=new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting)links.forEach(a=>a.classList.toggle('activo',a.hash==='#'+e.target.id));
+  }),{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('#inicio,section').forEach(x=>zona.observe(x));
+}
+</script>
+</body>
+</html>
